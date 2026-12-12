@@ -123,7 +123,7 @@ class EpgApi:
             _LOGGER.info("Date is %s and channel is %s, %s", date, channel, ptitle)
             date_ymd = date.split("-")
             ts = self.convert_to_timestamp(date_ymd[0], date_ymd[1], date_ymd[2]) + 28800
-            y=['$', '$L31', '', {'program': {'classification': {'age': 12, 'icons': {'summary': [], 'full': ['violence', 'fear', 'badLanguage']}}, 'contentEpisode': 'Error', 'dateString': date, 'duration': 43200, 'episodeNr': '1', 'episodeTitle': 'Error', 'genre': 'Actie', 'isMovie': False, 'latestVideo': False, 'originalTitle': None, 'program': None, 'programConcept': 'Actieserie', 'programTitle': ptitle, 'season': '1', 'timeString': '08:00', 'timestamp': ts, 'video': None, 'wonId': None, 'wonProgramId': None}}]
+            y={'program': {'classification': {'age': 12, 'icons': {'summary': [], 'full': ['violence', 'fear', 'badLanguage']}}, 'contentEpisode': 'Error', 'dateString': date, 'duration': 43200, 'episodeNr': '1', 'episodeTitle': 'Error', 'genre': 'Actie', 'isMovie': False, 'latestVideo': False, 'originalTitle': None, 'program': None, 'programConcept': 'Actieserie', 'programTitle': ptitle, 'season': '1', 'timeString': '08:00', 'timestamp': ts, 'video': None, 'wonId': None, 'wonProgramId': None}}
             return [self._parse_program(channel, y)]
 
     @staticmethod
